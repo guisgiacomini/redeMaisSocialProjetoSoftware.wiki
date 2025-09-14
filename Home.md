@@ -8,3 +8,7 @@ UC002 (Solicita Afiliação) - Lista de Classes candidatas
 <li> ONG
 </ul>
 
+UC003 (Aprova Afiliação) - Lista de Classes candidatas
+- Candidato
+- ONG
+- Voluntário
