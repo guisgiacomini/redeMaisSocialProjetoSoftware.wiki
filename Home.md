@@ -19,3 +19,8 @@ UC003 (Aprova Afiliação) - Lista de Classes candidatas
 - Afiliado
 - Conta
 - Perfil
+- E-mail
+- Representante
+- Habilidade
+- Interesse
+- Recomendação 
