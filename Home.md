@@ -12,3 +12,6 @@ UC003 (Aprova Afiliação) - Lista de Classes candidatas
 - Candidato
 - ONG
 - Voluntário
+- Campanha
+- Afiliado
+- Sistema
