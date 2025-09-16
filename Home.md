@@ -15,3 +15,4 @@ UC003 (Aprova Afiliação) - Lista de Classes candidatas
 - Campanha
 - Afiliado
 - Sistema
+- Email
