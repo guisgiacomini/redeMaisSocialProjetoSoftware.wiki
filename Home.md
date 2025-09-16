@@ -12,6 +12,14 @@ UC002 (Solicita Afiliação) - Lista de Classes candidatas
 <li> Afiliação
 <li> Voluntário
 <li> ONG
+<li> Perfil
+<li> Habilidades
+<li> Interesses
+<li> Validação
+<li> Aprovação
+<li> Certidões negativas de probidade
+administrativa e ineligibidade
+<li> E-mail
 </ul>
 
 
