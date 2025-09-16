@@ -1,9 +1,10 @@
 # Projeto de Software - 04N
 
-Guilherme Giacomini
+Guilherme Silveira Giacomini
 
-Carlos Eduardo Diniz
+Carlos Eduardo Diniz de Almeida
 
+UC002 - Guilherme Silveira Giacomini 
 UC002 (Solicita Afiliação) - Lista de Classes candidatas
 <ul>
 <li> Candidato
@@ -12,6 +13,8 @@ UC002 (Solicita Afiliação) - Lista de Classes candidatas
 <li> ONG
 </ul>
 
+
+UC003 - Carlos Eduardo Diniz de Almeida 
 UC003 (Aprova Afiliação) - Lista de Classes candidatas
 - Candidato
 - ONG
