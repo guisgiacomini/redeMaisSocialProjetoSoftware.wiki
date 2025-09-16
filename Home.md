@@ -1,5 +1,8 @@
 # Projeto de Software - 04N
 
+Guilherme Giacomini
+Carlos Eduardo Diniz
+
 UC002 (Solicita Afiliação) - Lista de Classes candidatas
 <ul>
 <li> Candidato
@@ -14,5 +17,5 @@ UC003 (Aprova Afiliação) - Lista de Classes candidatas
 - Voluntário
 - Campanha
 - Afiliado
-- Sistema
-- Email
+- Conta
+- Perfil
