@@ -1,6 +1,7 @@
 # Projeto de Software - 04N
 
 Guilherme Giacomini
+
 Carlos Eduardo Diniz
 
 UC002 (Solicita Afiliação) - Lista de Classes candidatas
