@@ -1,4 +1,3 @@
 # Diagrama de Classes de domínio
 
-
-![Diagrama de classes de domínio](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-de-classes-dominio/img/uc/diagrama-de-classes-dominio.svg)
+![diagrama-de-classes-dominio](https://github.com/user-attachments/assets/29e0f480-4961-458a-be8a-4af5a7b34bfd)
