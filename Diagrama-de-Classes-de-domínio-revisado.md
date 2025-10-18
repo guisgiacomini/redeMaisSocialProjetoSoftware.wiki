@@ -1,1 +1,2 @@
 # Diagrama de classes de domínio revisado
+![Diagrama de classes de domínio](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-de-classes-dominio-revisado/diagrama-dominio-revisado.svg)
