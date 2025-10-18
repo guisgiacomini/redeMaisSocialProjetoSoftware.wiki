@@ -20,6 +20,7 @@
 - [Telas - UC002](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Telas-%E2%80%90-UC002)
 - [Telas - UC003](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Telas-%E2%80%90-UC003)
 - [Diagrama de classes de domínio](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Diagrama-de-Classes-de-dom%C3%ADnio)
+- [Diagrama de classes de domínio REVISADO](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Diagrama-de-Classes-de-dom%C3%ADnio-revisado)
 
 <br>
 
