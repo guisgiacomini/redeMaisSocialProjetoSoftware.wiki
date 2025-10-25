@@ -3,9 +3,9 @@
 <br>
 
 ## Grupo ⚒️
-### Guilherme Silveira Giacomini
+### Guilherme Silveira Giacomini - UC002
 
-### Carlos Eduardo Diniz de Almeida
+### Carlos Eduardo Diniz de Almeida - UC003
 
 <br>
 
