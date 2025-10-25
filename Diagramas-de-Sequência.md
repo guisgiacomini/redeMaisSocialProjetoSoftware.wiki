@@ -23,4 +23,4 @@ Carlos Eduardo Diniz de Almeida - UC003
 ![Sequencia-UC003_FLUXO-ALTERNATIVO-candidato_reprovado]()
 
 ### 2.3 Não existem ONGs para recomendar
-![Sequencia-UC003_FLUXO-PRINCIPAL-sem-ongs]()
+![Sequencia-UC003_FLUXO-ALTERNATIVO-sem-ongs]()
