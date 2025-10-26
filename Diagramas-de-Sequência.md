@@ -24,10 +24,12 @@ Carlos Eduardo Diniz de Almeida - UC003
 ## 2. Fluxos alternativos
 
 ### 2.1 Não há candidatos para aprovação
-![Sequencia-UC003_FLUXO-ALTERNATIVO-sem_candidatos]()
+
+![fluxo-alternativo-sem-candidatos](https://github.com/user-attachments/assets/e044f8c0-660f-4e15-877f-4ee2fb3152ca)
 
 ### 2.2 Candidato reprovado
-![Sequencia-UC003_FLUXO-ALTERNATIVO-candidato_reprovado]()
+![fluxo-alternativo-reprovado](https://github.com/user-attachments/assets/eaf3f525-2ab3-4a21-8b28-af3b27d03a54)
+
 
 ### 2.3 Não existem ONGs para recomendar
-![Sequencia-UC003_FLUXO-ALTERNATIVO-sem-ongs]()
+![fluxo-alternativo-sem-ong](https://github.com/user-attachments/assets/a57635e8-7f0d-4a73-b947-8733bff86d33)
