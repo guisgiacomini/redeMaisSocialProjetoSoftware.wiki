@@ -5,11 +5,13 @@ Carlos Eduardo Diniz de Almeida - UC003
 
 # Conteúdos 📖
 
-
+*[UC002](#uc002)
 * [UC003](#uc003)
   - [Fluxo Principal](#1-fluxo-principal)
 
-
+# UC002
+1. Fluxo principal
+![fluxo-principal-uc02](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-sequencia/uc002/fluxo-principal.svg)
 # UC003
 ## 1. Fluxo principal
 
