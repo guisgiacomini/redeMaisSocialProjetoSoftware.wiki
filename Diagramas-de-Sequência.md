@@ -15,12 +15,10 @@ Carlos Eduardo Diniz de Almeida - UC003
 
 # UC003
 ## 1. Fluxo principal
-
-![fluxo--principal-uc003-1](https://github.com/user-attachments/assets/d7aa7a52-ec2a-498d-8e4f-b9f480b265ad)
-
-![fluxo-principal-2](https://github.com/user-attachments/assets/e2516808-08bc-4c02-b30a-ab50abba8ed0)
-
-![fluxo-uc003-3](https://github.com/user-attachments/assets/63c90251-5962-45f2-b7f4-60fc3083b0fe)
+![fluxo-uc003-1](https://github.com/user-attachments/assets/c8f74697-26a8-405b-91bf-38535d219c1e)
+![fluxo-uc003-2](https://github.com/user-attachments/assets/298685ea-e7ae-430c-afda-0f6f46bc6912)
+![fluxo-uc003-3](https://github.com/user-attachments/assets/a0640aa9-45af-491e-b7b4-739806fe7229)
+![fluxo-uc003-4](https://github.com/user-attachments/assets/a192989e-07f0-4911-825b-06b0fd38144f)
 
 
 
