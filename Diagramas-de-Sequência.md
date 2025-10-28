@@ -11,7 +11,8 @@ Carlos Eduardo Diniz de Almeida - UC003
 
 # UC002
 1. Fluxo principal
-![fluxo-principal-uc02](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-sequencia/uc002/fluxo-principal.svg)
+![svgviewer-output](https://github.com/user-attachments/assets/7d1f1bd0-93db-4445-91a8-2bdb64329f84)
+
 # UC003
 ## 1. Fluxo principal
 
