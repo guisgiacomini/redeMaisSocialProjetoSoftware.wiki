@@ -5,9 +5,16 @@ Carlos Eduardo Diniz de Almeida - UC003
 
 # Conteúdos 📖
 
+* [Código Diagramas de Sequência](#codigo-diagramas-de-sequencia-)
+
 * [UC002](#uc002)
 * [UC003](#uc003)
   - [Fluxo Principal](#1-fluxo-principal)
+  - [Fluxos Alternativos](#2-fluxos-alternativos)
+
+# Código diagramas de sequência 📱
+
+Clique [aqui](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/tree/main/diagrama-sequencia).
 
 # UC002
 1. Fluxo principal
