@@ -1,2 +1,3 @@
 # Diagrama de classes de domínio revisado
-![svgviewer-output](https://github.com/user-attachments/assets/58e883ce-160b-4819-a569-b059db5dff3d)
+
+<img width="1118" height="1256" alt="diagramarevisado" src="https://github.com/user-attachments/assets/912f7081-2598-40b6-b95e-1060064023da" />
