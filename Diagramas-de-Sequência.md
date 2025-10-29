@@ -18,7 +18,8 @@ Clique [aqui](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/tre
 
 # UC002
 1. Fluxo principal
-![svgviewer-output](https://github.com/user-attachments/assets/7d1f1bd0-93db-4445-91a8-2bdb64329f84)
+![diagram](https://github.com/user-attachments/assets/1e82ed83-4fc2-4856-9869-051b78a91362)
+
 
 # UC003
 ## 1. Fluxo principal
