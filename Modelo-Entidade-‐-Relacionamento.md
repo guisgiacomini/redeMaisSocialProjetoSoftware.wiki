@@ -2,6 +2,10 @@ Carlos Eduardo Diniz de Almeida - 10444407
 
 Guilherme Silveira Giacomini - 10435311
 
+# Modelo Entidade Relacionamento
+
+![modelo](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/mer/modelo-entidade-relacionamento.svg)
+
 
 # Script SQL
 
