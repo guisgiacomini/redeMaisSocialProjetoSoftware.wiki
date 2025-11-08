@@ -17,8 +17,7 @@ Carlos Eduardo Diniz de Almeida - UC003
 Clique [aqui](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/tree/main/diagrama-sequencia).
 
 # UC002
-![diagram](https://github.com/user-attachments/assets/ae4f6db3-3958-4c56-a5d0-71e460e297ab)
-
+![fluxo-principal](https://github.com/user-attachments/assets/3c02a10b-fc5b-4846-b0fe-4a5dc306e178)
 
 
 
