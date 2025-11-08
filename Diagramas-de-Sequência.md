@@ -24,9 +24,9 @@ Clique [aqui](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/tre
 
 # UC003
 ## 1. Fluxo principal
-![fluxo-uc003-1](https://github.com/user-attachments/assets/c8f74697-26a8-405b-91bf-38535d219c1e)
-![fluxo-uc003-2](https://github.com/user-attachments/assets/298685ea-e7ae-430c-afda-0f6f46bc6912)
-![fluxo-uc003-3](https://github.com/user-attachments/assets/a0640aa9-45af-491e-b7b4-739806fe7229)
+![fluxo-uc003-1](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-sequencia/uc003/fluxo-principal/fluxo-principal-1.svg)
+![fluxo-uc003-2](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-sequencia/uc003/fluxo-principal/fluxo-principal-2.svg)
+![fluxo-uc003-3](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/diagrama-sequencia/uc003/fluxo-principal/fluxo-principal-2-5.svg)
 ![fluxo-uc003-4](https://github.com/user-attachments/assets/a192989e-07f0-4911-825b-06b0fd38144f)
 
 
