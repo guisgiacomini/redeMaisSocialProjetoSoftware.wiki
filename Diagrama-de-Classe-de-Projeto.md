@@ -7,5 +7,5 @@ Carlos Eduardo Diniz de Almeirda - UC003
 
 
 ## UC003
-![diagrama-uc003](https://github.com/user-attachments/assets/dd345470-a1a0-47db-8975-7d4c57b73014)
+![classes-projeto-uc03](https://github.com/user-attachments/assets/cc3171e1-245f-46fb-9596-1a25ec08b704)
 
