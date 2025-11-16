@@ -4,9 +4,10 @@ Guilherme Silveira Giacomini - 10435311
 
 # Modelo Entidade Relacionamento
 
-![MER drawio](https://github.com/user-attachments/assets/ae565017-73bd-4373-aff9-dd99c4643b30)
+![MER](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/docs/mer/mer-em-png.png)
 
 
+Clique [aqui](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/docs/mer/MER-imagem.svg) para ver o MER em formato .svg.
 
 
 # Script SQL
