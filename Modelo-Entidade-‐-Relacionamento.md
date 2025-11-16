@@ -4,7 +4,8 @@ Guilherme Silveira Giacomini - 10435311
 
 # Modelo Entidade Relacionamento
 
-![MER-imagem](https://github.com/user-attachments/assets/a4236bfd-1b16-4abc-8fba-c84975508d7d)
+![MER drawio](https://github.com/user-attachments/assets/ae565017-73bd-4373-aff9-dd99c4643b30)
+
 
 
 
