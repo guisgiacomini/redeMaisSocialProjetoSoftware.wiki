@@ -22,7 +22,9 @@
 - [Diagrama de classes de domínio](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Diagrama-de-Classes-de-dom%C3%ADnio)
 - [Diagrama de classes de domínio REVISADO](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Diagrama-de-Classes-de-dom%C3%ADnio-revisado)
 - [Diagrama de sequência](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Diagramas-de-Sequ%C3%AAncia)
-
+- [Modelo Entidade Relacionamento](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Modelo-Entidade-%E2%80%90-Relacionamento)
+  - [Vídeo sobre o MER](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/V%C3%8DDEO-sobre-o-MER)
+- [Diagrama de Classes de projeto](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/wiki/Diagrama-de-Classe-de-Projeto)
 <br>
 
 ## Lista de Classes candidatas
