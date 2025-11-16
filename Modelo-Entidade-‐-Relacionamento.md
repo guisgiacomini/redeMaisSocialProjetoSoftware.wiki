@@ -4,7 +4,8 @@ Guilherme Silveira Giacomini - 10435311
 
 # Modelo Entidade Relacionamento
 
-![modelo](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/blob/main/mer/MER-imagem.svg)
+![MER-imagem](https://github.com/user-attachments/assets/a4236bfd-1b16-4abc-8fba-c84975508d7d)
+
 
 
 # Script SQL
