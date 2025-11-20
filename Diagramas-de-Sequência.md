@@ -25,10 +25,12 @@ Clique [aqui](https://github.com/guisgiacomini/redeMaisSocialProjetoSoftware/tre
 
 # UC003
 ## 1. Fluxo principal
-![fluxo-uc003-1](https://github.com/user-attachments/assets/82d6917b-26e8-4bc6-bec9-462e5d7012d5)
-![fluxo-uc003-2](https://github.com/user-attachments/assets/276003b4-163f-4d95-b458-2759d7d11d7b)
-![fluxo-uc003-3](https://github.com/user-attachments/assets/52227449-916e-4b71-b9a4-cffd95e9d062)
-![fluxo-uc003-3](https://github.com/user-attachments/assets/a23d35e3-1b56-498d-b0bd-c7f1b399d42e)
+![fluxo-principal-1](https://github.com/user-attachments/assets/1ad05762-67f2-4225-b441-0d2b69f0cde8)
+![fluxo-principal-2](https://github.com/user-attachments/assets/d4763c09-a251-4787-b72c-264c6b28aa36)
+![fluxo-principal-3](https://github.com/user-attachments/assets/577b64e3-2d67-462d-b031-0c64b0b7fca9)
+![fluxo-principal-4](https://github.com/user-attachments/assets/1c155ae8-4b7f-4384-a18d-5aec1346e071)
+
+
 
 
 
